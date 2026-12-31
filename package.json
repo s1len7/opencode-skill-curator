@@ -1,0 +1,41 @@
+{
+  "name": "opencode-skill-curator",
+  "version": "0.1.0",
+  "description": "OpenCode plugin that reports duplicate and stale skills and archives them only after user approval",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "skills",
+    "curator"
+  ],
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test \"test/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@opencode/plugin": "^2.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/s1len7/opencode-skill-curator.git"
+  },
+  "homepage": "https://github.com/s1len7/opencode-skill-curator#readme",
+  "bugs": {
+    "url": "https://github.com/s1len7/opencode-skill-curator/issues"
+  },
+  "author": "silent"
+}
